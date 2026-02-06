@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نمبر بوك السعودية - دليل شامل للبحث عن الأرقام</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.8em;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        header p {
+            font-size: 1.2em;
+            opacity: 0.95;
+        }
+
+        .search-section {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+            padding: 40px;
+            margin: 30px 40px;
+            border-radius: 15px;
+            border: 2px solid #667eea30;
+        }
+
+        .search-box {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .search-box input {
+            flex: 1;
+            padding: 15px 20px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 1.1em;
+            transition: all 0.3s ease;
+        }
+
+        .search-box input:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .search-box button {
+            padding: 15px 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .search-box button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .search-tabs {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .tab {
+            padding: 10px 25px;
+            background: white;
+            border: 2px solid #667eea;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .tab.active {
+            background: #667eea;
+            color: white;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .intro {
+            background: linear-gradient(135deg, #f093fb15 0%, #f5576c15 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+            border-right: 5px solid #f093fb;
+        }
+
+        .intro p {
+            font-size: 1.15em;
+            line-height: 2;
+            color: #555;
+        }
+
+        h2 {
+            color: #667eea;
+            font-size: 2.2em;
+            margin: 50px 0 25px 0;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #667eea30;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            right: 0;
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        h3 {
+            color: #764ba2;
+            font-size: 1.6em;
+            margin: 30px 0 15px 0;
+        }
+
+        p {
+            margin-bottom: 20px;
+            color: #555;
+            font-size: 1.05em;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .feature-card:nth-child(even) {
+            background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .feature-card h3 {
+            color: #333;
+            margin-top: 0;
+            font-size: 1.4em;
+        }
+
+        .feature-card p {
+            color: #555;
+            margin: 0;
+        }
+
+        .steps {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+        }
+
+        .step {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin: 20px 0;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5em;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .step-content {
+            flex: 1;
+        }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .comparison-table th {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            text-align: right;
+            font-size: 1.1em;
+        }
+
+        .comparison-table td {
+            padding: 20px;
+            border-bottom: 1px solid #e0e0e0;
+            background: white;
+        }
+
+        .comparison-table tr:nth-child(even) td {
+            background: #f8f9fa;
+        }
+
+        .comparison-table tr:hover td {
+            background: #f0f0f0;
+        }
+
+        .benefits-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .benefit-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            border-right: 4px solid #667eea;
+            transition: all 0.3s ease;
+        }
+
+        .benefit-item:hover {
+            transform: translateX(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .benefit-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.3em;
+            flex-shrink: 0;
+        }
+
+        .faq {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+        }
+
+        .faq-item {
+            background: white;
+            padding: 25px;
+            margin: 15px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .faq-question {
+            font-weight: bold;
+            color: #667eea;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+
+        .faq-answer {
+            color: #555;
+            margin: 0;
+        }
+
+        .cta-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 50px;
+            text-align: center;
+            margin: 40px 0;
+            border-radius: 15px;
+        }
+
+        .cta-section h2 {
+            color: white;
+            border: none;
+            margin: 0 0 20px 0;
+        }
+
+        .cta-section h2::after {
+            display: none;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 15px 50px;
+            background: white;
+            color: #667eea;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 1.2em;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        footer p {
+            color: white;
+            margin: 0;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #ffeaa715 0%, #fbda6115 100%);
+            padding: 25px;
+            border-radius: 10px;
+            border-right: 5px solid #ffeaa7;
+            margin: 20px 0;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            .search-box {
+                flex-direction: column;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            h2 {
+                font-size: 1.8em;
+            }
+
+            .content {
+                padding: 20px;
+            }
+
+            .step {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔍 نمبر بوك السعودية</h1>
+            <p>دليلك الشامل للبحث عن الأرقام والتعرف على هوية المتصل في المملكة العربية السعودية</p>
+        </header>
+
+        <div class="search-section">
+            <div class="search-tabs">
+                <div class="tab active">بحث بالرقم</div>
+                <div class="tab">بحث بالاسم</div>
+            </div>
+            <div class="search-box">
+                <input type="text" placeholder="أدخل رقم الهاتف أو الاسم للبحث...">
+                <button>بحث الآن</button>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="intro">
+                <p>
+                    أصبحت المكالمات المجهولة جزءًا من الحياة اليومية في المملكة العربية السعودية. أحيانًا يكون الرقم مهمًا، وأحيانًا أخرى يُفضّل تجاهله. هنا يأتي دور <a href="https://numberbooksaudia.com" target="_blank" style="color: #667eea; font-weight: bold; text-decoration: none; border-bottom: 2px solid #667eea;">"نمبر بوك السعودية"</a>، حيث يساعد المستخدمين على تحديد هوية المتصل قبل معاودة الاتصال. يبحث الكثيرون عن أدوات للتحقق من الأرقام لتجنب التخمين وتوفير الوقت. منصتنا توفر حلاً بسيطاً وواضحاً وفورياً دون الحاجة إلى تحميل أي تطبيق.
+                </p>
+            </div>
+
+            <h2>📱 ما هو نمبر بوك السعودية؟</h2>
+            <p>
+                <a href="https://numberbooksaudia.com" target="_blank" style="color: #667eea; font-weight: bold; text-decoration: none; border-bottom: 2px solid #667eea;">نمبر بوك السعودية</a> هو خدمة إلكترونية مخصصة للبحث عن أرقام الهواتف في المملكة العربية السعودية. تتيح للمستخدمين معرفة معلومات المتصل من خلال إدخال رقم الجوال أو الهاتف الأرضي مباشرة عبر الموقع، مما يساعد على معرفة هوية المتصل قبل الرد على المكالمة.
+            </p>
+
+            <div class="highlight-box">
+                <h3>💡 الفرق الجوهري</h3>
+                <p>
+                    على عكس دلائل الهاتف التقليدية، تعتمد <a href="https://numberbooksaudia.com" target="_blank" style="color: #667eea; font-weight: bold; text-decoration: none; border-bottom: 2px solid #667eea;">نمبر بوك السعودية</a> على نظام رقمي سريع وسهل الاستخدام ويمكن الوصول إليه من أي جهاز. لا حاجة لكتب مطبوعة أو الاتصال بخدمة العملاء أو البحث اليدوي، فجميع العمليات تتم عبر الإنترنت وبشكل فوري.
+                </p>
+            </div>
+
+            <h2>⚙️ كيف يعمل نمبر بوك السعودية؟</h2>
+            <p>
+                تم تصميم آلية نمبر بوك السعودية لتكون سهلة وبسيطة للمستخدمين. عندما يدخل المستخدم رقمًا في مربع البحث، يتحقق النظام من مصادر البيانات المتاحة المتعلقة بأرقام الهواتف السعودية. قد تشمل هذه المصادر السجلات العامة والبيانات التي يساهم بها المستخدمون والقوائم الموثوقة.
+            </p>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>👤 اسم المتصل</h3>
+                    <p>معرفة الاسم المسجل للرقم إن وجد في قاعدة البيانات</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📞 نوع الرقم</h3>
+                    <p>تحديد ما إذا كان الرقم جوال أو هاتف أرضي</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🌐 تفاصيل الشبكة</h3>
+                    <p>معلومات عن مزود الخدمة والشبكة المستخدمة</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📍 الموقع المحتمل</h3>
+                    <p>معرفة المنطقة المحتملة داخل المملكة</p>
+                </div>
+            </div>
+
+            <h2>🚀 كيفية الاستخدام</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <strong>افتح الموقع</strong>
+                        <p>قم بفتح الموقع الإلكتروني على هاتفك أو جهاز الكمبيوتر الخاص بك</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <strong>ابحث عن مربع البحث</strong>
+                        <p>ستجد مربع البحث بشكل واضح في الصفحة الرئيسية</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <strong>أدخل الرقم</strong>
+                        <p>أدخل رقم الهاتف السعودي الذي تريد التحقق منه</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <strong>انقر على البحث</strong>
+                        <p>اضغط على زر البحث وانتظر النتائج</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <strong>اعرض المعلومات</strong>
+                        <p>شاهد معلومات المتصل المتاحة بوضوح</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2>✨ الميزات الرئيسية</h2>
+            <div class="benefits-list">
+                <div class="benefit-item">
+                    <div class="benefit-icon">🌐</div>
+                    <div>
+                        <strong>الوصول عبر الإنترنت دون تثبيت</strong>
+                        <p>يعمل الموقع مباشرة من خلال المتصفح دون الحاجة إلى تطبيقات أو استهلاك مساحة تخزين</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">💰</div>
+                    <div>
+                        <strong>بحث مجاني</strong>
+                        <p>تتيح خدمتنا للمستخدمين التحقق من الأرقام دون أي رسوم أو عوائق مالية</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🇸🇦</div>
+                    <div>
+                        <strong>قاعدة بيانات مخصصة للسعودية</strong>
+                        <p>نظامنا يركز بالكامل على الأرقام السعودية مما يجعل النتائج أكثر دقة وملاءمة</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🔍</div>
+                    <div>
+                        <strong>البحث بالاسم والرقم</strong>
+                        <p>يمكن للمستخدمين البحث باستخدام الرقم أو الاسم عند توفر البيانات</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">📱</div>
+                    <div>
+                        <strong>يعمل على جميع الأجهزة</strong>
+                        <p>تجربة مستخدم سلسة على الهاتف والجهاز اللوحي والكمبيوتر</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🎯</div>
+                    <div>
+                        <strong>واجهة بسيطة وسهلة</strong>
+                        <p>التصميم واضح ويسهل على المستخدمين الجدد فهمه واستخدامه مباشرة</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2>🎯 لماذا تستخدم نمبر بوك؟</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>🚫 تجنب المكالمات غير المعروفة</h3>
+                    <p>التحقق من الرقم قبل إعادة الاتصال لاتخاذ القرار المناسب</p>
+                </div>
+                <div class="feature-card">
+                    <h3>👥 التعرف على جهات الاتصال</h3>
+                    <p>تنظيم جهات الاتصال بشكل أفضل ومعرفة الأرقام غير المحفوظة</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🛡️ تقليل المكالمات المزعجة</h3>
+                    <p>التعرف على الأرقام المتكررة أو المشبوهة والتعامل معها بحذر</p>
+                </div>
+                <div class="feature-card">
+                    <h3>⏱️ توفير الوقت</h3>
+                    <p>بحث واحد يوفر وضوحاً فورياً بدلاً من البحث اليدوي</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🔐 تعزيز الأمان</h3>
+                    <p>التحقق من المتصلين قبل مشاركة المعلومات الشخصية</p>
+                </div>
+                <div class="feature-card">
+                    <h3>✅ تجنب الاحتيال</h3>
+                    <p>الحماية من المكالمات الاحتيالية والمشبوهة</p>
+                </div>
+            </div>
+
+            <h2>📊 مقارنة: البحث عبر الإنترنت مقابل التطبيقات</h2>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>الميزة</th>
+                        <th>البحث عبر الإنترنت</th>
+                        <th>التطبيقات</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>استهلاك المساحة</strong></td>
+                        <td>لا يستهلك مساحة تخزين</td>
+                        <td>يستهلك مساحة على الجهاز</td>
+                    </tr>
+                    <tr>
+                        <td><strong>الأذونات المطلوبة</strong></td>
+                        <td>لا تحتاج أذونات خلفية</td>
+                        <td>تتطلب أذونات متعددة</td>
+                    </tr>
+                    <tr>
+                        <td><strong>سرعة الوصول</strong></td>
+                        <td>وصول فوري وسريع</td>
+                        <td>قد يكون أبطأ بسبب التحميل</td>
+                    </tr>
+                    <tr>
+                        <td><strong>التحديثات</strong></td>
+                        <td>لا تحتاج تحديثات إلزامية</td>
+                        <td>تتطلب تحديثات مستمرة</td>
+                    </tr>
+                    <tr>
+                        <td><strong>سهولة الاستخدام</strong></td>
+                        <td>استخدام فوري من المتصفح</td>
+                        <td>يحتاج تحميل وتثبيت</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="cta-section">
+                <h2>جرب نمبر بوك السعودية الآن</h2>
+                <p>ابدأ البحث عن الأرقام واكتشف هوية المتصلين بسهولة وسرعة</p>
+                <a href="https://numberbooksaudia.com" target="_blank" class="cta-button">ابدأ البحث المجاني</a>
+            </div>
+
+            <h2>❓ الأسئلة الشائعة</h2>
+            <div class="faq">
+                <div class="faq-item">
+                    <div class="faq-question">هل نمبر بوك السعودية مجاني في الاستخدام؟</div>
+                    <div class="faq-answer">نعم، عمليات البحث الأساسية متاحة مجاناً لجميع المستخدمين دون أي رسوم.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">هل أحتاج إلى تحميل تطبيق؟</div>
+                    <div class="faq-answer">لا، الخدمة تعمل مباشرة عبر المتصفح دون الحاجة لتحميل أي تطبيق.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">هل يمكنني البحث بالاسم بدلاً من الرقم؟</div>
+                    <div class="faq-answer">نعم، توفر المنصة إمكانية البحث بالاسم عندما تكون البيانات متاحة.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">هل يعمل فقط مع الأرقام السعودية؟</div>
+                    <div class="faq-answer">نعم، الخدمة مخصصة للأرقام السعودية فقط لضمان أعلى دقة في النتائج.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">هل المعلومات دقيقة وموثوقة؟</div>
+                    <div class="faq-answer">نعمل على توفير أدق المعلومات الممكنة من مصادر موثوقة ومحدثة باستمرار.</div>
+                </div>
+            </div>
+
+            <div class="highlight-box">
+                <h3>⚖️ الخصوصية والاستخدام المسؤول</h3>
+                <p>
+                    تم تصميم نمبر بوك لأغراض معلوماتية فقط. يجب على المستخدمين احترام قوانين الخصوصية وتجنب أي استخدام غير مناسب. لا نشجع على المضايقة أو التتبع أو أي أنشطة غير قانونية. الخدمة موجودة فقط لمساعدة المستخدمين على التعرف على المكالمات واتخاذ قرارات مدروسة.
+                </p>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2024 نمبر بوك السعودية - جميع الحقوق محفوظة</p>
+            <p style="margin-top: 10px; opacity: 0.8;">خدمة معلوماتية للبحث عن الأرقام في المملكة العربية السعودية</p>
+        </footer>
+    </div>
+</body>
+</html>
